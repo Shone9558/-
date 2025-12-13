@@ -1,11 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>情緒音樂盒</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+
+    <header>
+        <h1>情緒音樂盒</h1>
+        <p class="subtitle">用音樂陪伴你的心情</p>
+    </header>
+
+    <section class="emotion-section">
+        <h2>選擇你的情緒</h2>
+
+        <div class="emotion-buttons">
+            <button class="emotion-btn happy" data-emotion="happy">😊 開心</button>
+            <button class="emotion-btn sad" data-emotion="sad">😢 難過</button>
+            <button class="emotion-btn relax" data-emotion="relax">😌 放鬆</button>
+            <button class="emotion-btn angry" data-emotion="angry">😠 生氣</button>
+        </div>
+    </section>
+
+    <section class="player-section">
+        <h2>音樂播放區</h2>
+        <audio id="musicPlayer" controls>
+            <source src="" type="audio/mp3" />
+        </audio>
+    </section>
 </body>
 </html>
